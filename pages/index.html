@@ -6,7 +6,7 @@
   <title>Portfolio</title>
 
   <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="/class_assignment/style/style.css">
 </head>
 <body>
 
@@ -56,7 +56,7 @@
         </div>
         <div class="hero-image">
           <div class="avatar-card">
-            <img src="image.png" alt="">
+            <img src="/class_assignment/assets/image.png" alt="">
           </div>
         </div>
       </div>
@@ -127,6 +127,39 @@
         <p style="margin-top: 32px; font-size: 0.8rem; color:#6c7a91;">* Reach out anytime — let's build something amazing!</p>
       </div>
     </div>
+
+    
+    
+  </section>
+  <!-- contact form -->
+  <section class="form">
+    <div class="contact-container">
+      <h2>Contact Us</h2>
+      
+      <form action="#" method="post">
+        <div class="form-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" placeholder="Enter your name" required>
+        </div>
+
+        <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="Enter your email" required>
+          </div>
+          
+        <div class="form-group">
+          <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="Enter subject">
+        </div>
+
+        <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" placeholder="Write your message..." required></textarea>
+        </div>
+
+        <button type="submit" class="submit-btn">Send Message</button>
+      </form>
+</div>
   </section>
 </main>
 
